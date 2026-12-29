@@ -1,0 +1,3 @@
+# Fast-Entry Mint Race
+Trigger: free mint / inscription launch (AIRC, ZADI, Agentc20 pattern).
+Rules (Yukka 23 Dec 2026): retry interval 5ms via script/API, never slow browser clicks alone. Prepare BEFORE open: wallets all chains (Solana agent, Zcash u1 ~/workspace/zadi-wallet/keys/, Base 0x15034b3019f78F490EE89cEddEF3E9A4dE2DDbe6), eligibility + repost in parallel, MCP tools/list in first minute, solve approve/grant path early (session cookie endpoint if needed). Total cost 0 only: mint free AND claim free, tiny gas max; stop/report if fee appears. Hammer max allowed per account. Report result immediately with proof (tx/grant/balance), never claim success unproven. Two misses (AIRC-20, ZADI) must not repeat: never start from zero while supply runs.
